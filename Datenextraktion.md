@@ -1,6 +1,4 @@
-# CommonCrawl - Analyse - CSV-Output
-
-## Aus Metadaten (WAT-Dateien) extrahierbare Daten:
+## Aus Metadaten extrahierbare Daten:
 
 | Name                        | Datentyp   |                                   |
 |-----------------------------|------------|-----------------------------------|
@@ -25,7 +23,7 @@
 | Header-Länge                | int32      |                                   |
 
 
-## Aus Crawls (WARC-Dateien) extrahierbare Daten:
+## Aus Crawls extrahierbare Daten:
 
 | Name                        | Datentyp   |                                   |
 |-----------------------------|------------|-----------------------------------|
