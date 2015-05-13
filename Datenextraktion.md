@@ -19,20 +19,17 @@
 | Encoding                    | string     | UTF-8                             |
 | Populäre Skripte            | string[]   | jquery,angular                    |
 | Populäre Styles             | string[]   | bootstrap                         |
-| Hosting auf eigener Domain  | bool       | oder Verwendung CDNs (welche?)    |
+| Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
+| Grad Links intern/extern    | int[2]     | 27/18                             |
 
 
 ## Aus Crawls extrahierbare Daten:
 
 | Name                        | Datentyp   |                                   |
 |-----------------------------|------------|-----------------------------------|
-| ***ID***                    | int32/64   | ID auf URL                        |
-| valides XML                 | bool       | (XHTML), Verwendung Schema?       |
+| ***ID***                    | int64      |                                   |
+| valides XML (XHTML)         | bool       |                                   |
 | Tracking Code               | string[]   | Piwik,Google-Analytics            |
 | Social Buttons              | string[]   | Facebook,Instagram,Google+        |
-| ->  Grad intern/extern      | float      | oder nominelle Werte              |
-| Out-Degree (intern)         | int8       |                                   |
-| Out-Degree (extern)         | int8       |                                   |
-| Benutzung bestimmter Header | bool       | für bestimmte jeweils eine Spalte |
 | Content-Länge               | int        |                                   |
-| Header-Länge                | int32      |                                   |
+| Header-Länge                | int        |                                   |
