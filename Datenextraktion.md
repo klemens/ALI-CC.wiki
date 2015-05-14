@@ -9,7 +9,7 @@
 | URL                         | string     | http://test.test/cool.html?lng=de |
 | -> *Domain*                 | string     | test.test                         |
 | -> *TLD*                    | string     | test                              |
-| ->  Path                    | string     | cool.htm                          |
+| ->  Path                    | string     | cool.html                         |
 | ->  Sprachen                | string     | de                                |
 | Server                      | string     | Apache (2.4)                      |
 | Caching                     | bool       | weitere Metadaten (TTL)           |
