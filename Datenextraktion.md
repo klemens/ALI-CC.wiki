@@ -9,6 +9,7 @@
 | URL                         | string     | http://test.test/cool.html?lng=de |
 | -> *Domain*                 | string     | test.test                         |
 | -> *TLD*                    | string     | test                              |
+| -> *Public Suffix*          | string     | amazon.co.uk -> co.uk ([Details]) |
 | ->  Path                    | string     | cool.html                         |
 | ->  Sprachen                | string     | de                                |
 | Server                      | string     | Apache (2.4)                      |
@@ -22,6 +23,7 @@
 | Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
 | Grad Links intern/extern    | int[2]     | 27/18                             |
 
+[Details]: https://publicsuffix.org/
 
 ## Aus Crawls extrahierbare Daten:
 
