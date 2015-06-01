@@ -6,7 +6,7 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 
 | Name                        | Datentyp   | Beispiele                         |
 |-----------------------------|------------|-----------------------------------|
-| **ID**                      | int64      |                                   |
+| **ID**                      | string     |                                   |
 | *Crawl* (Name/ID)           | string     | 2015-March                        |
 | *Paket* (Name/ID)           | string     | CC-MAIN-20150226074103-00177-...  |
 | Zeitstempel                 | timestamp  | Zeitpunkt des Crawls              |
