@@ -6,24 +6,24 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 
 | Name                        | Datentyp   | Beispiele                         |
 |-----------------------------|------------|-----------------------------------|
-| **ID**                      | string     |                                   |
-| Zeitstempel                 | timestamp  | Zeitpunkt des Crawls              |
-| URL                         | string     | http://test.test/cool.html?lng=de |
-| -> *Domain*                 | string     | test.test                         |
-| -> *TLD*                    | string     | test                              |
-| -> *Public Suffix*          | string     | amazon.co.uk -> co.uk ([Details]) |
-| ->  Path                    | string     | cool.html                         |
-| ->  Sprachen                | string     | de                                |
+| **ID**                      | uint128    |                                   |
+| Zeitstempel                 | uint32     | Zeitpunkt des Crawls              |
+| -> *Protokoll*              | bool       | http[s]                           |
+| -> *SL-Domain*              | string     | amazon.co.uk                      |
+| -> *TLD*                    | string     | uk                                |
+| -> *Public Suffix*          | string     | co.uk ([Details])                 |
+| ->  Pfadtiefe               | uint8      | cool.html                         |
+| ->  Pfadtiefe               | uint16     | cool.html                         |
 | Server                      | string     | Apache (2.4)                      |
 | Caching                     | bool       | weitere Metadaten (TTL)           |
 | Kompression                 | bool/str   | weitere Metadaten (Typ, Stärke)   |
-| Cookies                     | bool       | weitere Metadaten (Keys)          |
+| Cookies                     | uint16     | Anzahl Cookies                    |
 | MIME-Typ                    | string     | text/html                         |
 | Encoding                    | string     | UTF-8                             |
-| Populäre Skripte            | string[]   | jquery,angular                    |
-| Populäre Styles             | string[]   | bootstrap                         |
+| Populäre Skripte            | string[]   | jquery,angular (clustering)       |
+| Populäre Styles             | string[]   | bootstrap (clustering)            |
 | Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
-| Grad Links intern/extern    | int[2]     | 27/18                             |
+| Grad Links intern/extern    | uint16[2]  | 27/18                             |
 
 [Details]: https://publicsuffix.org/
 
