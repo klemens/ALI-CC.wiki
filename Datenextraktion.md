@@ -7,7 +7,7 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | Name                        | Datentyp   | Beispiele                         |
 |-----------------------------|------------|-----------------------------------|
 | **ID**                      | uint128    |                                   |
-| Zeitstempel                 | uint32     | Zeitpunkt des Crawls              |
+| Zeitstempel                 | string     | Zeitpunkt des Crawls (ISO 8601)   |
 | -> *Protokoll*              | bool       | http[s]                           |
 | -> *SL-Domain*              | string     | amazon.co.uk                      |
 | -> *TLD*                    | string     | uk                                |
