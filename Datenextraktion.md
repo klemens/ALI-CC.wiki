@@ -9,11 +9,11 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | **ID**                      | uint128    |                                   |
 | Zeitstempel                 | string     | Zeitpunkt des Crawls (ISO 8601)   |
 | -> *Protokoll*              | bool       | http[s]                           |
-| -> *SL-Domain*              | string     | amazon.co.uk                      |
+| -> *Hostname*               | string     | amazon.co.uk                      |
 | -> *TLD*                    | string     | uk                                |
 | -> *Public Suffix*          | string     | co.uk ([Details])                 |
 | ->  Pfadtiefe               | uint8      | cool.html                         |
-| ->  Pfadtiefe               | uint16     | cool.html                         |
+| ->  Pfadlänge               | uint16     | cool.html                         |
 | Server                      | string     | Apache (2.4)                      |
 | Caching                     | bool       | weitere Metadaten (TTL)           |
 | Kompression                 | bool/str   | weitere Metadaten (Typ, Stärke)   |
