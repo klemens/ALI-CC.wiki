@@ -14,7 +14,7 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | -> *Public Suffix*          | string     | co.uk ([Details])                 |
 | ->  Pfadtiefe               | uint8      | cool.html                         |
 | ->  Pfadlänge               | uint16     | cool.html                         |
-| Server                      | string     | Apache (2.4)                      |
+| [Server](Webserver)         | string     | Apache (2.4)                      |
 | Caching                     | bool       | weitere Metadaten (TTL)           |
 | Kompression                 | bool/str   | weitere Metadaten (Typ, Stärke)   |
 | Cookies                     | uint16     | Anzahl Cookies                    |
