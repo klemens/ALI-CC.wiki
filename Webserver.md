@@ -1,0 +1,8 @@
+* Apache
+* nginx
+* IIS
+* GWS (Google Webserver)
+* Coyote (Tomcat, Achtung: "Apache-Coyote")
+* GSE (Google Servlet Engine)
+* LiteSpeed
+* lighttpd
