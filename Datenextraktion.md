@@ -27,13 +27,27 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 
 [Details]: https://publicsuffix.org/
 
-## Aus Crawls extrahierbare Daten:
+## Verteilte Extraktion
 
-| Name                        | Datentyp   |                                   |
-|-----------------------------|------------|-----------------------------------|
-| ***ID***                    | int64      |                                   |
-| valides XML (XHTML)         | bool       |                                   |
-| Tracking Code               | string[]   | Piwik,Google-Analytics            |
-| Social Buttons              | string[]   | Facebook,Instagram,Google+        |
-| Content-Länge               | int        |                                   |
-| Header-Länge                | int        |                                   |
+| WAT-Paket                                     | Zuständiger Server | Status  |
+|-----------------------------------------------|--------------------|---------|
+| wat-paths-2015-18-shuffled-3832944131-part-00 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-01 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-02 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-03 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-04 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-05 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-06 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-07 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-08 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-09 | asa.crpt.de        |         |
+| wat-paths-2015-18-shuffled-3832944131-part-10 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-11 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-12 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-13 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-14 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-15 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-16 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-17 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-18 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-19 | aspra8.fmi         |         |
