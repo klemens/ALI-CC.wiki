@@ -41,7 +41,7 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | ->  Pfadlänge               | uint16     | cool.html                         |
 | [Server](Webserver)         | string     | apache                            |
 | Kompression                 | bool       | gzip/deflate in Content-Encoding  |
-| Cookies                     | uint16     | Anzahl Cookies                    |
+| Cookies                     | bool       | Set-Cookie vorhanden              |
 | MIME-Typ                    | string     | text/html                         |
 | Encoding                    | string     | UTF-8                             |
 | Populäre Skripte            | string[]   | jquery,angular (clustering)       |
