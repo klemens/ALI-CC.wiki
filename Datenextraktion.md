@@ -43,10 +43,8 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | Kompression                 | bool       | gzip/deflate in Content-Encoding  |
 | Cookies                     | bool       | Set-Cookie vorhanden              |
 | MIME-Typ                    | string     | text/html                         |
-| Encoding                    | string     | UTF-8                             |
 | Populäre Skripte            | string[]   | jquery,angular (clustering)       |
 | Populäre Styles             | string[]   | bootstrap (clustering)            |
 | Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
-| Grad Links intern/extern    | uint16[2]  | 27/18                             |
 
 [Details]: https://publicsuffix.org/
