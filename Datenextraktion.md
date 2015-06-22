@@ -39,7 +39,8 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | -> *Public Suffix*          | string     | co.uk ([Details])                 |
 | ->  Pfadtiefe               | uint8      | cool.html                         |
 | ->  Pfadlänge               | uint16     | cool.html                         |
-| [Server](Webserver)         | string     | Apache (2.4)                      |
+| [Server](Webserver)         | string     | apache                            |
+| IP-Version 6                | bool       | IPv6                              |
 | Caching                     | bool       | weitere Metadaten (TTL)           |
 | Kompression                 | bool/str   | weitere Metadaten (Typ, Stärke)   |
 | Cookies                     | uint16     | Anzahl Cookies                    |
@@ -49,6 +50,5 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | Populäre Styles             | string[]   | bootstrap (clustering)            |
 | Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
 | Grad Links intern/extern    | uint16[2]  | 27/18                             |
-| IP-Version 6                | bool       | IPv6
 
 [Details]: https://publicsuffix.org/
