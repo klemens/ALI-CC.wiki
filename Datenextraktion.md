@@ -49,5 +49,6 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | Populäre Styles             | string[]   | bootstrap (clustering)            |
 | Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
 | Grad Links intern/extern    | uint16[2]  | 27/18                             |
+| IP-Version 6                | bool       | IPv6
 
 [Details]: https://publicsuffix.org/
