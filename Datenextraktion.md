@@ -31,7 +31,7 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 
 | Name                        | Datentyp   | Beispiele                         |
 |-----------------------------|------------|-----------------------------------|
-| **ID**                      | uint128    |                                   |
+| ID                          | uint128    |                                   |
 | Zeitstempel                 | string     | Zeitpunkt des Crawls (ISO 8601)   |
 | -> *Protokoll*              | bool       | http[s]                           |
 | -> *Hostname*               | string     | amazon.co.uk                      |
@@ -43,8 +43,9 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | Kompression                 | bool       | gzip/deflate in Content-Encoding  |
 | Cookies                     | bool       | Set-Cookie vorhanden              |
 | MIME-Typ                    | string     | text/html                         |
-| Populäre Skripte            | string[]   | jquery,angular (clustering)       |
-| Populäre Styles             | string[]   | bootstrap (clustering)            |
+| Charset                     | string     | utf/windows/iso-8859              |
 | Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
+| Interne Links               | uint16     | # relative Links + gleicher Host  |
+| Externe Links               | uint16     | # ausgehende Links                |
 
 [Details]: https://publicsuffix.org/
