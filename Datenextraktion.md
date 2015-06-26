@@ -33,12 +33,12 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 |-----------------------------|------------|-----------------------------------|
 | ID                          | uint128    | Als Hex-Zahl                      |
 | Zeitstempel                 | string     | In ISO 8601                       |
-| -> *Protokoll*              | bool       | https ja/nein                     |
-| -> *Hostname*               | string     | _amazon.co.uk_                    |
-| -> *TLD*                    | string     | _uk_                              |
-| -> *Public Suffix*          | string     | _co.uk_ ([Details])               |
-| ->  Pfadtiefe               | uint8      | test/cool/cool.html -> _3_        |
-| ->  Pfadlänge               | uint16     | test/cool/cool.html -> _19_       |
+| Protokoll                   | bool       | https ja/nein                     |
+| Hostname                    | string     | _amazon.co.uk_                    |
+| TLD                         | string     | _uk_                              |
+| Public Suffix               | string     | _co.uk_ ([Details])               |
+| Pfadtiefe                   | uint8      | test/cool/cool.html -> _3_        |
+| Pfadlänge                   | uint16     | test/cool/cool.html -> _19_       |
 | [Server](Webserver)         | string     | _apache_                          |
 | Kompression                 | bool       | gzip/deflate in Content-Encoding  |
 | Cookies                     | bool       | Set-Cookie vorhanden              |
