@@ -29,21 +29,21 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 
 ## Aus Metadaten extrahierbare Daten:
 
-| Name                        | Datentyp   | Beispiele                         |
+| Name                        | Datentyp   | Beschreibung / _Beispiele_        |
 |-----------------------------|------------|-----------------------------------|
-| ID                          | uint128    |                                   |
-| Zeitstempel                 | string     | Zeitpunkt des Crawls (ISO 8601)   |
-| -> *Protokoll*              | bool       | http[s]                           |
-| -> *Hostname*               | string     | amazon.co.uk                      |
-| -> *TLD*                    | string     | uk                                |
-| -> *Public Suffix*          | string     | co.uk ([Details])                 |
-| ->  Pfadtiefe               | uint8      | cool.html                         |
-| ->  Pfadlänge               | uint16     | cool.html                         |
-| [Server](Webserver)         | string     | apache                            |
+| ID                          | uint128    | Als Hex-Zahl                      |
+| Zeitstempel                 | string     | In ISO 8601                       |
+| -> *Protokoll*              | bool       | https ja/nein                     |
+| -> *Hostname*               | string     | _amazon.co.uk_                    |
+| -> *TLD*                    | string     | _uk_                              |
+| -> *Public Suffix*          | string     | _co.uk_ ([Details])               |
+| ->  Pfadtiefe               | uint8      | test/cool/cool.html -> _3_        |
+| ->  Pfadlänge               | uint16     | test/cool/cool.html -> _19_       |
+| [Server](Webserver)         | string     | _apache_                          |
 | Kompression                 | bool       | gzip/deflate in Content-Encoding  |
 | Cookies                     | bool       | Set-Cookie vorhanden              |
-| MIME-Typ                    | string     | text/html                         |
-| Charset                     | string     | utf/windows/iso-8859              |
+| MIME-Typ                    | string     | _text/html_                       |
+| Charset                     | string     | _utf_/_windows_/_iso-8859_        |
 | Hosting auf eigener Domain  | bool       | CDN ja/nein                       |
 | Interne Links               | uint16     | # relative Links + gleicher Host  |
 | Externe Links               | uint16     | # ausgehende Links                |
