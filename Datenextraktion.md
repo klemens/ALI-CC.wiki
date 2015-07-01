@@ -15,7 +15,7 @@
 | wat-paths-2015-18-shuffled-3832944131-part-10 | aspra8.fmi         | **fertig** |
 | wat-paths-2015-18-shuffled-3832944131-part-11 | aspra8.fmi         | **fertig** |
 | wat-paths-2015-18-shuffled-3832944131-part-12 | aspra8.fmi         | **fertig** |
-| wat-paths-2015-18-shuffled-3832944131-part-13 | aspra8.fmi         | läuft   |
+| wat-paths-2015-18-shuffled-3832944131-part-13 | aspra8.fmi         | *pausiert* |
 | wat-paths-2015-18-shuffled-3832944131-part-14 | aspra8.fmi         |         |
 | wat-paths-2015-18-shuffled-3832944131-part-15 | aspra8.fmi         |         |
 | wat-paths-2015-18-shuffled-3832944131-part-16 | aspra8.fmi         |         |
