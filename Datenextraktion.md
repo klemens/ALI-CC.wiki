@@ -23,7 +23,7 @@
 | wat-paths-2015-18-shuffled-3832944131-part-18 | aspra8.fmi         |         |
 | wat-paths-2015-18-shuffled-3832944131-part-19 | aspra8.fmi         |         |
 
-\* Aufgrund falscher Annahmen über die Eindeutigkeit der Dateinamen wurden einige Ergebnisdateien überschrieben. Das Problem wurde am 01.07.2015 behoben und ein Teil der überschriebenen Dateien aus den täglichen Backups wiederhergestellt.
+\* Aufgrund falscher Annahmen über die Eindeutigkeit der Dateinamen wurden einige Ergebnisdateien überschrieben. Das Problem wurde am 01.07.2015 behoben und ein Großteil der überschriebenen Dateien (bis auf am selben Tag überschriebene Dateien) konnte aus den täglichen Backups wiederhergestellt werden.
 
 ## BBC Beispiel
 
