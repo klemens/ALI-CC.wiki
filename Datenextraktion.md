@@ -7,16 +7,16 @@
 | wat-paths-2015-18-shuffled-3832944131-part-02 | asa.crpt.de        |         |
 | wat-paths-2015-18-shuffled-3832944131-part-03 | asa.crpt.de        |         |
 | wat-paths-2015-18-shuffled-3832944131-part-04 | asa.crpt.de        |         |
-| wat-paths-2015-18-shuffled-3832944131-part-05 | asa.crpt.de        |         |
-| wat-paths-2015-18-shuffled-3832944131-part-06 | asa.crpt.de        | läuft*   |
+| wat-paths-2015-18-shuffled-3832944131-part-05 | asa.crpt.de        | läuft   |
+| wat-paths-2015-18-shuffled-3832944131-part-06 | asa.crpt.de        | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-07 | asa.crpt.de        | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-08 | asa.crpt.de        | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-09 | asa.crpt.de        | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-10 | aspra8.fmi         | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-11 | aspra8.fmi         | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-12 | aspra8.fmi         | **fertig*** |
-| wat-paths-2015-18-shuffled-3832944131-part-13 | aspra8.fmi         | läuft   |
-| wat-paths-2015-18-shuffled-3832944131-part-14 | aspra8.fmi         |         |
+| wat-paths-2015-18-shuffled-3832944131-part-13 | aspra8.fmi         | **fertig** |
+| wat-paths-2015-18-shuffled-3832944131-part-14 | aspra8.fmi         | läuft   |
 | wat-paths-2015-18-shuffled-3832944131-part-15 | aspra8.fmi         |         |
 | wat-paths-2015-18-shuffled-3832944131-part-16 | aspra8.fmi         |         |
 | wat-paths-2015-18-shuffled-3832944131-part-17 | aspra8.fmi         |         |
