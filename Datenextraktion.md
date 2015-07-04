@@ -7,7 +7,7 @@
 | wat-paths-2015-18-shuffled-3832944131-part-02 | asa.crpt.de        |         |
 | wat-paths-2015-18-shuffled-3832944131-part-03 | asa.crpt.de        |         |
 | wat-paths-2015-18-shuffled-3832944131-part-04 | asa.crpt.de        |         |
-| wat-paths-2015-18-shuffled-3832944131-part-05 | asa.crpt.de        | **fertig*** |
+| wat-paths-2015-18-shuffled-3832944131-part-05 | asa.crpt.de        | **fertig** |
 | wat-paths-2015-18-shuffled-3832944131-part-06 | asa.crpt.de        | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-07 | asa.crpt.de        | **fertig*** |
 | wat-paths-2015-18-shuffled-3832944131-part-08 | asa.crpt.de        | **fertig*** |
