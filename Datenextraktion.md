@@ -60,7 +60,7 @@ CREATE TABLE "meta"."meta" (
     "timestamp"         TIMESTAMP NOT NULL,
     "url_https"         BOOLEAN NOT NULL,
     "url_hostname"      CHARACTER LARGE OBJECT NOT NULL,
-    "url_tld"           CHARACTER VARYING (24) NOT NULL,
+    "url_tld"           CHARACTER VARYING (24) NULL,
     "url_suffix"        CHARACTER VARYING (43) NULL,
     "url_path_depth"    TINYINT NOT NULL,
     "url_path_lenght"   SMALLINT NOT NULL,
