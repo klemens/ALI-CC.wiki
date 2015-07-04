@@ -51,3 +51,26 @@ https://gist.github.com/Smerity/e750f0ef0ab9aa366558#file-bbc-pretty-wat
 | Externe Links               | uint16     | # ausgehende Links                |
 
 [Details]: https://publicsuffix.org/
+
+## Datenbank-Schema
+
+```sql
+CREATE TABLE "meta"."meta" (
+    "uuid"              CHARACTER (32) NOT NULL,
+    "timestamp"         TIMESTAMP NOT NULL,
+    "url_https"         BOOLEAN NOT NULL,
+    "url_hostname"      CHARACTER LARGE OBJECT NOT NULL,
+    "url_tld"           CHARACTER VARYING (24) NOT NULL,
+    "url_suffix"        CHARACTER VARYING (43) NULL,
+    "url_path_depth"    TINYINT NOT NULL,
+    "url_path_lenght"   SMALLINT NOT NULL,
+    "server"            CHARACTER VARYING (13) NULL,
+    "compression"       BOOLEAN NOT NULL,
+    "cookies"           BOOLEAN NOT NULL,
+    "mime"              CHARACTER VARYING (255) NULL,
+    "charset"           CHARACTER VARYING (9) NULL,
+    "cdn"               BOOLEAN NOT NULL,
+    "links_internal"    SMALLINT NOT NULL,
+    "links_external"    SMALLINT NOT NULL
+);
+```
